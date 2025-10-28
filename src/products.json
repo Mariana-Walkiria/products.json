@@ -162,8 +162,6 @@ console.table(filteredOrders);
 
  /* 9 */
 
- console.log(profile);
-
  const profile = {
   name: "Fernando",
   age: 30,
@@ -207,6 +205,194 @@ console.log(profile);
 
 /* 1.2*/
 
+{ "name": "Alice", "age": 30, }  
+{ 'name': 'Alice' }              
+{ name: "Alice" }                 
+
+[
+    {
+        "name": "Alice",
+        "age": 30
+    }
+]
+
+/* 1.3*/
+
+[
+  {
+ ''name': 'André',
+  'age':32,
+  'skill': 'doctor'
+  }
+]
+
+[
+  {
+    "name": "André",
+    "age": 32,
+    "skill": "doctor"
+  }
+]
+
+/* 1.4 */
+
+[
+  {
+    id: 4
+    costumer: Jose
+    total: 1500.00
+  }
+]
+
+[
+  {
+  "ide": 4,
+  "costumer": "José",
+  "total": 1500.00
+  }
+]
+
+/* 1.5 */
+
+const payment = [
+  {paymentId: 1, costumer: "Josefa", value: 3500},
+  {paymentId: 2, costumer: "Luiza", value: 15},
+  {paymentId: 3, costumer: "Henriqueta", value: 20},
+  {paymentId: 4, costumer: "Monica", value: 500},
+  {paymentId: 5, costumer: "Pedro", value: 39}
+]
+
+console.log(payment);
+
+/* 1.6 */
+
+[
+    {
+        "paymentId": 1,
+        "costumer": "Josefa",
+        "value": 3500
+    },
+    {
+        "paymentId": 2,
+        "costumer": "Luiza",
+        "value": 15
+    },
+    {
+        "paymentId": 3,
+        "costumer": "Henriqueta",
+        "value": 20
+    },
+    {
+        "paymentId": 4,
+        "costumer": "Monica",
+        "value": 500
+    },
+    {
+        "paymentId": 5,
+        "costumer": "Pedro",
+        "value": 39
+    }
+]
+
+/* 1.7 */
+
+const payment =[
+
+    {
+        "paymentId": 1,
+        "costumer": "Josefa",
+        "value": 3500
+    },
+    {
+        "paymentId": 2,
+        "costumer": "Luiza",
+        "value": 15
+    },
+    {
+        "paymentId": 3,
+        "costumer": "Henriqueta",
+        "value": 20
+    },
+    {
+        "paymentId": 4,
+        "costumer": "Monica",
+        "value": 500
+    },
+    {
+        "paymentId": 5,
+        "costumer": "Pedro",
+        "value": 39
+    }
+]
+console.table (payment);
+
+/* 1.8 */
+
+const payment = [
+  {paymentId: 1, costumer: "Josefa", value: 3500},
+  {paymentId: 2, costumer: "Luiza", value: 15},
+  {paymentId: 3, costumer: "Henriqueta", value: 20},
+  {paymentId: 4, costumer: "Monica", value: 500},
+  {paymentId: 5, costumer: "Pedro", value: 39}
+];
+
+const jsonString = JSON.stringify(payment);
+
+console.log(jsonString);
 
 
+/* 1.9 */
+[
+  {
+    "paymentId": 1,
+    "cliente": "Josefa",
+    "valor": 3500
+  },
+  {
+    "paymentId": 2,
+    "cliente": "Luiza",
+    "valor": 15
+  },
+  {
+    "paymentId": 3,
+    "cliente": "Henriqueta",
+    "valor": 20
+  },
+  {
+    "paymentId": 4,
+    "cliente": "Monica",
+    "valor": 500
+  },
+  {
+    "paymentId": 5,
+    "cliente": "Pedro",
+    "valor": 39
+  }
+]
+
+/* 2.0 */
+
+const payment = [
+  { paymentId: 1, costumer: "Josefa", value: 3500 },
+  { paymentId: 2, costumer: "Luiza", value: 15 },
+  { paymentId: 3, costumer: "Henriqueta", value: 20 },
+  { paymentId: 4, costumer: "Monica", value: 500 },
+  { paymentId: 5, costumer: "Pedro", value: 39 }
+];
+
+console.table(payment, ["value"]);
+
+/* 2.1 */
+
+const payments = [
+  { paymentId: 1, customer: "Josefa", value: 3500 },
+  { paymentId: 2, customer: "Luiza", value: 15 },
+  { paymentId: 3, customer: "Henriqueta", value: 20 },
+  { paymentId: 4, customer: "Monica", value: 500 },
+  { paymentId: 5, customer: "Pedro", value: 39 }
+];
+
+const filteredPayments = payments.filter(p => p.paymentId > 1);
+
+console.table(filteredPayments);
 
