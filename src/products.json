@@ -1,0 +1,212 @@
+
+/* 1 */
+[
+  {
+    "id" : 42,
+    "name" : "Haren",
+    "price" : "15"
+  
+  },
+
+  {
+    "id" : 30,
+    "name" : "Luiza",
+    "price" : "47"
+  },
+
+  {
+    "id" : 14,
+    "name" : "Henrique",
+    "price" : "37"
+    
+  },
+
+  {
+    "id" : 27,
+    "name" : "Gabrielle",
+    "price" : "15"
+    
+  }
+]
+
+/* 2*/
+
+[
+ {
+    "orderid" : 15,
+    "custumer" : "lulu ltda",
+    "total" : "1500"
+  
+  },
+  {
+    "orderid" : 300,
+    "custumer" : "robotic ltda",
+    "total" : "500"
+  
+  },
+
+  {
+    "orderid" : 150,
+    "custumer" : "hans ltda",
+    "total" : "300"
+  
+  }
+
+]
+
+/* 3*/
+
+const orders = [
+  {
+    "orderid": 15,
+    "custumer": "lulu ltda",
+    "total": 1500
+  },
+  {
+    "orderid": 300,
+    "custumer": "robotic ltda",
+    "total": 500
+  },
+  {
+    "orderid": 150,
+    "custumer": "hans ltda",
+    "total": 300
+  }
+];
+
+console.log(orders);
+
+JSON.parse(JSON.stringify(orders));
+
+
+
+/*4*/
+
+
+const orders = [
+  {
+    "orderid": 15,
+    "custumer": "lulu ltda",
+    "total": 1500
+  },
+  {
+    "orderid": 300,
+    "custumer": "robotic ltda",
+    "total": 500
+  },
+  {
+    "orderid": 150,
+    "custumer": "hans ltda",
+    "total": 300
+  }
+];
+
+console.log(orders);
+
+const text = JSON.stringify(orders, null, 2);
+console.log(text);
+
+/* 5 */
+
+const orders = [
+  { orderId: 15, customer: "Lulu Ltda", total: 1500 },
+  { orderId: 300, customer: "Robotic Ltda", total: 500 },
+  { orderId: 150, customer: "Hans Ltda", total: 300 }
+];
+
+console.table(orders);
+
+/* 6 */ 
+
+const orders = [
+  { orderId: 15, customer: "Lulu Ltda", total: 1500 },
+  { orderId: 300, customer: "Robotic Ltda", total: 500 },
+  { orderId: 150, customer: "Hans Ltda", total: 300 }
+];
+
+console.table(orders, ["orderId"]);
+
+/* 7 */
+
+const orders = [
+  { orderId: 15, customer: "Lulu Ltda", total: 99 },
+  { orderId: 300, customer: "Robotic Ltda", total: 10 },
+  { orderId: 150, customer: "Hans Ltda", total: 300 }
+];
+
+const filteredOrders = orders.filter(order => order.orderId > 101);
+console.table(filteredOrders);
+
+/* 8 */
+ [
+
+  {
+    "theme": "red",
+    "language": " pt-br ",
+    "notifications": "true"
+  },
+
+    {
+    "theme": "blue",
+    "language": " pt-fr ",
+    "notifications": "true"
+  },
+
+    {
+    "theme": "pink",
+    "language": "pt-es",
+    "notifications": "false"
+  }
+
+ ]
+
+ /* 9 */
+
+ console.log(profile);
+
+ const profile = {
+  name: "Fernando",
+  age: 30,
+  city: "NY",
+  skills: ["JavaScript", "HTML", "CSS"]
+};
+
+console.log(profile);
+
+/* 10 */ 
+[
+  {
+  "name": "Fernando",
+  "age": 30,
+  "city": "NY",
+  "skills": ["JavaScript", "HTML", "CSS"]
+  }
+
+]
+
+/* 1.1 */
+
+{
+    "store": "vestuário",
+    "items": [
+        {
+            "sku": "t3289",
+            "name": "tenis aeronave",
+            "price":4999.00,
+            "tags": [
+                "vestuário"
+            ]
+        },
+        {
+            "sku": "c316",
+            "name": "casado inverno",
+            "price": 1989.00
+        }
+    ]
+}
+
+/* 1.2*/
+
+
+
+
